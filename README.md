@@ -17,7 +17,7 @@ Sou **Marcos Simões**, sócio-fundador e desenvolvedor. Conduzo o front-end e t
 O camaleão muda de cor e continua sendo o mesmo animal. O Kamalion segue essa ideia: cada pessoa entra em um painel feito para o trabalho dela, e todos usam os mesmos dados e as mesmas regras.
 
 <p align="center">
-  <img src="imagens/perfis.jpg" alt="Três perfis: quem cria vai da ideia ao vídeo publicado, quem edita vai do pedido à entrega aprovada e quem vende vai da vitrine ao pedido enviado." width="100%">
+  <img src="perfis.jpg.png" alt="Três perfis: quem cria vai da ideia ao vídeo publicado, quem edita vai do pedido à entrega aprovada e quem vende vai da vitrine ao pedido enviado." width="100%">
 </p>
 
 | Perfil | O que resolve na plataforma |
@@ -46,7 +46,7 @@ Um painel administrativo acompanha a operação inteira.
 **Resultado:** a abertura caiu para cerca de 1 segundo.
 
 <p align="center">
-  <img src="imagens/resultado.png" alt="Consultas ao banco para abrir a edição da loja: 509 antes, cerca de 10 depois." width="100%">
+  <img src="resultado.png" alt="Consultas ao banco para abrir a edição da loja: 509 antes, cerca de 10 depois." width="100%">
 </p>
 
 ### 2. Uma identidade visual pesada demais para o celular
@@ -78,25 +78,20 @@ flowchart LR
     F --> X[Pagamentos, IA e lojas externas]
 ```
 
+## Stack Tecnológica
+
 | Área | Tecnologias |
-| --- | --- |
-| Interface | Hotwire (Turbo e Stimulus), JavaScript, HTML, CSS |
-| Servidor | Ruby on Rails 8, APIs REST, tarefas em segundo plano |
-| Dados | PostgreSQL |
-| Infraestrutura | AWS (EC2 e S3), Nginx, GitHub Actions |
-| Qualidade | Minitest, análise estática de segurança e auditoria de dependências |
+|---|---|
+| Linguagens | Ruby, JavaScript, Python, SQL |
+| Frontend | HTML5, CSS3, ERB, Hotwire (Turbo e Stimulus.js) |
+| Backend | Ruby on Rails 8, FastAPI, Node.js, APIs REST, Webhooks |
+| Banco de dados | PostgreSQL, SQLite, Active Record |
+| Infraestrutura | AWS (EC2, S3, SES), Docker, Linux, Nginx |
+| DevOps | Git, GitHub Actions, CI/CD |
+| Qualidade | Minitest, Pytest, Selenium, Playwright, RuboCop |
+| Segurança | JWT, OAuth, BCrypt, Brakeman |
+| Inteligência Artificial | DeepSeek, AWS Rekognition, Agentes de IA |
+| Processamento assíncrono | Active Job, Solid Queue, WebSockets |
+| Monitoramento | Sentry |
+| Integrações | Asaas, TikTok Shop, Nuvemshop, WhatsApp |
 
-## O que este projeto diz sobre mim
-
-- **Penso no produto antes da tela.** Como sócio, participo da decisão sobre o que construir, além de construir.
-- **Aprendo a ferramenta que o problema pede.** Minha base é React, TypeScript e Python. No Kamalion, trabalho com Rails e Hotwire.
-- **Meço antes de otimizar** e deixo um teste para o problema não voltar.
-- **Uso IA com critério:** dentro do produto e como apoio no desenvolvimento, com revisão e testes.
-
-Para ver código meu aberto, com React 19, TypeScript e FastAPI, visite o [projeto de autenticação do hackathon](https://github.com/DevWizardMarcos/HACKTHON), feito em equipe.
-
-## Vamos conversar
-
-Se você procura alguém que transita entre interface, regra de negócio e produto, [fale comigo no LinkedIn](https://www.linkedin.com/in/marcos-simoes-ms/).
-
-<sub>Kamalion, sua marca e suas ilustrações são de uso reservado.</sub>
