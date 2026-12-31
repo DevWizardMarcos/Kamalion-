@@ -8,7 +8,7 @@ Plataforma web que reúne criadores de conteúdo, editores de vídeo e lojistas 
 
 Sou **Marcos Simões**, sócio-fundador e desenvolvedor. Conduzo o front-end e trabalho em parceria no back-end.
 
-<a href="https://www.linkedin.com/in/marcos-simoes-ms/"><img src="https://cdn.simpleicons.org/linkedin/ffffff" alt="LinkedIn" height="22"></a> <a href="https://portifolinodev.vercel.app"><img src="imagens/1798677065565_image.png" alt="" height="22"> Portfólio</a> <a href="https://github.com/DevWizardMarcos"><img src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub" height="22"></a>
+<a href="https://www.linkedin.com/in/marcos-simoes-ms/"><img src="imagens/linkedin-branco.svg" alt="LinkedIn" height="22"></a> <a href="https://portifolinodev.vercel.app"><img src="imagens/1798677065565_image.png" alt="Portfólio" height="22"></a> <a href="https://github.com/DevWizardMarcos"><img src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub" height="22"></a>
 
 > O código é privado, porque o Kamalion é um produto comercial. Esta página mostra o problema, as decisões e o meu papel. Em entrevista, posso explicar qualquer parte com mais detalhe.
 
