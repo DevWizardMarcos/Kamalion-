@@ -1,4 +1,6 @@
-![Kamalion: um sistema, três peles. A mesma plataforma, adaptada a quem cria, a quem edita e a quem vende.](Assets k/capa.jpg)
+<p align="center">
+  <img src="capa.jpg" alt="Kamalion: um sistema, três peles. A mesma plataforma, adaptada a quem cria, a quem edita e a quem vende." width="100%">
+</p>
 
 # Kamalion
 
@@ -6,7 +8,7 @@ Plataforma web que reúne criadores de conteúdo, editores de vídeo e lojistas 
 
 Sou **Marcos Simões**, sócio-fundador e desenvolvedor. Conduzo o front-end e trabalho em parceria no back-end.
 
-[LinkedIn](https://www.linkedin.com/in/marcos-simoes-ms/) · [Portfólio](https://portifolinodev.vercel.app) · [GitHub](https://github.com/DevWizardMarcos)
+<a href="https://www.linkedin.com/in/marcos-simoes-ms/"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" height="22"></a> <a href="https://portifolinodev.vercel.app"><img src="imagens/chapeu-portfolio.png" alt="" height="22"> Portfólio</a> <a href="https://github.com/DevWizardMarcos"><img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" height="22"></a>
 
 > O código é privado, porque o Kamalion é um produto comercial. Esta página mostra o problema, as decisões e o meu papel. Em entrevista, posso explicar qualquer parte com mais detalhe.
 
@@ -14,7 +16,9 @@ Sou **Marcos Simões**, sócio-fundador e desenvolvedor. Conduzo o front-end e t
 
 O camaleão muda de cor e continua sendo o mesmo animal. O Kamalion segue essa ideia: cada pessoa entra em um painel feito para o trabalho dela, e todos usam os mesmos dados e as mesmas regras.
 
-![Três perfis: quem cria vai da ideia ao vídeo publicado, quem edita vai do pedido à entrega aprovada e quem vende vai da vitrine ao pedido enviado.](imagens/perfis.jpg)
+<p align="center">
+  <img src="imagens/perfis.jpg" alt="Três perfis: quem cria vai da ideia ao vídeo publicado, quem edita vai do pedido à entrega aprovada e quem vende vai da vitrine ao pedido enviado." width="100%">
+</p>
 
 | Perfil | O que resolve na plataforma |
 | --- | --- |
@@ -41,7 +45,9 @@ Um painel administrativo acompanha a operação inteira.
 
 **Resultado:** a abertura caiu para cerca de 1 segundo.
 
-![Consultas ao banco para abrir a edição da loja: 509 antes, cerca de 10 depois.](imagens/resultado.png)
+<p align="center">
+  <img src="imagens/resultado.png" alt="Consultas ao banco para abrir a edição da loja: 509 antes, cerca de 10 depois." width="100%">
+</p>
 
 ### 2. Uma identidade visual pesada demais para o celular
 
